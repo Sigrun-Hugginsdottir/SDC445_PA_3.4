@@ -4,11 +4,11 @@ const Counter  = () =>  {
     const [count, setCount] = useState(0);
     
     const handleInc = () => {
-        setCount(count + 5);
+        setCount(count + 1);
     };
 
     const handleDec = () => {
-        setCount(count - 5);
+        setCount(count - 1);
     };
 
     return (
